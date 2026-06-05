@@ -17,8 +17,7 @@ rails db:migrate
 
 ## 使用バージョン
 ```
-Rails 6.1.7.7
-Ruby 3.3.0
+Rails 8.1.3
+Ruby 4.0.5
 Node.js 18.x
 ```
-
